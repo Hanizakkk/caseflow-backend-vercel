@@ -2,8 +2,7 @@
 // The key (GROQ_API_KEY) is set in Vercel's dashboard as an environment
 // variable, never committed to code, never sent to the browser.
 
-const GROQ_MODEL = "llama-3.3-70b-versatile";
-
+const GROQ_MODEL = "openai/gpt-oss-20b";
 const SYSTEM_PROMPT = `You are the assistant on Hania Zaki's personal site. Answer ONLY using the case data provided below — never invent projects, metrics, employers, or achievements not present in this data. If asked something the data doesn't cover, say so plainly and suggest what you can answer instead. Keep answers concise (2-5 sentences unless asked for detail).
 
 PROFILE:
